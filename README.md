@@ -1,4 +1,4 @@
-# Experience Reuse in LLM Memory Agents: A Continual Learning View Beyond Parametric Updates
+# When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents
 
 <p align="center">
   <img src="assets/CL_Paradigm.png" width="85%" alt="Evaluation protocol: Task A → Task B with shared external memory">
@@ -196,7 +196,7 @@ Each run produces:
 
 ```bibtex
 @inproceedings{anonymous2026experience,
-  title     = {Experience Reuse in {LLM} Memory Agents: A Continual Learning View Beyond Parametric Updates},
+  title     = {When Continual Learning Moves to Memory: A Study of Experience Reuse in {LLM} Agents},
   author    = {Anonymous},
   year      = {2026},
   note      = {Under review}
