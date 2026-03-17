@@ -1,0 +1,7 @@
+training,task,condition,succ,rr,ft
+∅→A,A,Cond-Agg,97.0,98.95,60.0
+∅→A,A,Cond-Ind,96.5,98.95,50.0
+∅→A,A,Cond-Step,99.0,100.0,80.0
+∅→B,B,Cond-Agg,65.5,76.86,52.18
+∅→B,B,Cond-Ind,55.0,85.19,19.57
+∅→B,B,Cond-Step,79.5,98.15,57.61

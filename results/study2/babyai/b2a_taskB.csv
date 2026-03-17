@@ -1,0 +1,4 @@
+condition,succ,rr,ft,d_succ_bwt,d_rr,d_ft
+Cond-Agg,49.5,79.59,20.59,3.0,8.16,-0.98
+Cond-Ind,36.0,60.2,12.75,4.0,7.14,0.98
+Cond-Step,48.5,72.45,25.49,0.5,-5.1,5.88

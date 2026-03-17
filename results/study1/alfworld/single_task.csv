@@ -1,0 +1,5 @@
+training,task,mem_repr,succ,rr,ft
+∅→A,A,Raw,92.0,94.74,40.0
+∅→A,A,Insights,97.0,98.95,60.0
+∅→B,B,Raw,80.5,88.89,70.66
+∅→B,B,Insights,65.5,76.86,52.18
