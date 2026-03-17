@@ -79,8 +79,6 @@ We model each memory unit as a key–value pair *(k, v)*, separating **represent
 │   ├── run_prewarm.sh             #   Online learning with prewarm (transfer)
 │   └── run_eval_after.sh          #   Eval-only probe for BWT measurement
 ├── results/                       # Experiment results (CSV)
-│   ├── study1/{alfworld,babyai}/  #   Study 1: Memory Representation
-│   └── study2/{alfworld,babyai}/  #   Study 2: Memory Organization
 ├── indices/                       # Pre-split task indices (train/test)
 │   ├── alfworld/
 │   └── babyai/
@@ -191,30 +189,6 @@ Each run produces:
     ├── cumulative_success_series.json
     └── *.png                  # Auto-generated metric plots
 ```
-
----
-
-## Experiment Results
-
-Pre-computed results from the paper are provided as CSV files under `results/`.
-
-```
-results/
-├── study1/                        # Memory Representation (Raw vs. Insight)
-│   ├── alfworld/
-│   │   ├── baseline.csv           # No-memory baseline success rates
-│   │   ├── single_task.csv        # Single-task training (∅→A, ∅→B)
-│   │   ├── a2b_taskA.csv          # BWT: Task A perf after A→B sequence
-│   │   ├── a2b_taskB.csv          # FWT: Task B perf after A→B sequence
-│   │   ├── b2a_taskA.csv          # FWT: Task A perf after B→A sequence
-│   │   └── b2a_taskB.csv          # BWT: Task B perf after B→A sequence
-│   └── babyai/                    # (same structure)
-└── study2/                        # Memory Organization (Cond-Agg / Cond-Ind / Cond-Step)
-    ├── alfworld/                  # (same structure)
-    └── babyai/
-```
-
-Each CSV contains averaged metrics across runs: `succ` (success rate), `rr` (retention rate), `ft` (forward transfer / new learning rate), and transfer deltas (`d_succ_fwt`, `d_rr`, `d_ft`).
 
 ---
 

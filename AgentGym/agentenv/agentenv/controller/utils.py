@@ -874,49 +874,19 @@ def _init_worker_evaluator(init_args: dict):
     # 重建Tasks
     # 注意：这里需要从agentenv.envs导入，而不是从controller导入
     try:
-        from agentenv.envs import (
-            AlfWorldTask, WebshopTask, SciworldTask, TextCraftTask,
-            WebarenaTask, SqlGymTask, BabyAITask, TodoTask, MovieTask,
-            SheetTask, WeatherTask, AcademiaTask, SearchQATask,
-            MazeTask, WordleTask, MathBenchTask, GPQATask, FactCheckTask, SearchQAActionTask
-        )
+        from agentenv.envs import AlfWorldTask, BabyAITask
     except ImportError:
-        # 如果直接导入失败，尝试从相对路径导入
         import sys
         import os
-        # 获取agentenv包的路径
         current_dir = os.path.dirname(os.path.abspath(__file__))
         agentenv_dir = os.path.join(current_dir, '..', '..')
         if agentenv_dir not in sys.path:
             sys.path.insert(0, agentenv_dir)
-        from agentenv.envs import (
-            AlfWorldTask, WebshopTask, SciworldTask, TextCraftTask,
-            WebarenaTask, SqlGymTask, BabyAITask, TodoTask, MovieTask,
-            SheetTask, WeatherTask, AcademiaTask, SearchQATask, SearchQAActionTask,
-            MazeTask, WordleTask, MathBenchTask, GPQATask,
-            FactCheckTask
-        )
+        from agentenv.envs import AlfWorldTask, BabyAITask
     
     task_classes_map = {
         "AlfWorldTask": AlfWorldTask,
-        "WebshopTask": WebshopTask,
-        "SciworldTask": SciworldTask,
-        "TextCraftTask": TextCraftTask,
-        "WebarenaTask": WebarenaTask,
-        "SqlGymTask": SqlGymTask,
         "BabyAITask": BabyAITask,
-        "TodoTask": TodoTask,
-        "MovieTask": MovieTask,
-        "SheetTask": SheetTask,
-        "WeatherTask": WeatherTask,
-        "AcademiaTask": AcademiaTask,
-        "SearchQATask": SearchQATask,
-        "SearchQAActionTask": SearchQAActionTask,
-        "MazeTask": MazeTask,
-        "WordleTask": WordleTask,
-        "MathBenchTask": MathBenchTask,
-        "GPQATask": GPQATask,
-        "FactCheckTask": FactCheckTask,
     }
 
 
