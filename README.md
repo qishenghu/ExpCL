@@ -1,4 +1,4 @@
-# When Experience Helps and Hurts: A Continual Learning View of Memory LLM Agents
+# Experience Reuse in LLM Memory Agents: A Continual Learning View Beyond Parametric Updates
 
 <p align="center">
   <img src="assets/CL_Paradigm.png" width="85%" alt="Evaluation protocol: Task A → Task B with shared external memory">
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Memory-augmented LLM agents accumulate experience in external memory rather than updating model weights. Because old experience is preserved and new experience can always be appended, such agents appear to sidestep the stability–plasticity dilemma of parametric continual learning. **We argue that this intuition is incomplete**: the bottleneck shifts to *retrieval*, where old and new memories compete for a finite context window.
+Memory-augmented LLM agents offer an appealing shortcut to continual learning: rather than updating model parameters, they accumulate experience in external memory, seemingly sidestepping the stability–plasticity dilemma of parametric learning. We show that this challenge does not disappear but resurfaces at the memory level. Under a limited context window, old and new experiences compete during retrieval, relocating the continual-learning bottleneck from parameter updates to memory access.
 
 This repository provides the code and data for reproducing our two-study investigation:
 
@@ -21,10 +21,10 @@ This repository provides the code and data for reproducing our two-study investi
 
 ### Key Findings
 
-> 1. **Abstraction shapes whether memory helps or hurts.** Raw trajectories inject task-specific procedures that displace reasoning under task shift; abstract insights preserve functional guidance.
-> 2. **Negative transfer concentrates on hard cases.** Cross-task retrieval disproportionately harms cases the agent cannot yet solve on its own.
-> 3. **Finer-grained organization is not universally better.** The design achieving the best forward transfer can simultaneously produce the worst forgetting.
-> 4. **A stability–plasticity trade-off emerges through retrieval.** External memory relocates — rather than removes — the continual-learning problem.
+> 1. **Abstract procedural memories transfer more reliably than detailed trajectories.** Raw trajectories inject task-specific procedures that displace reasoning under task shift; abstract insights preserve functional guidance.
+> 2. **Negative transfer disproportionately harms the hard cases.** Cross-task retrieval harms cases the agent cannot yet solve on its own, while easier cases remain comparatively robust.
+> 3. **Finer-grained memory organization is not universally beneficial.** Designs that yield strong forward transfer can simultaneously induce severe forgetting.
+> 4. **External memory reshapes the continual-learning problem.** The bottleneck moves from parameter updates to memory representation and retrieval design.
 
 ### Sample Results
 
@@ -196,7 +196,7 @@ Each run produces:
 
 ```bibtex
 @inproceedings{anonymous2026experience,
-  title     = {When Experience Helps and Hurts: A Continual Learning View of Memory {LLM} Agents},
+  title     = {Experience Reuse in {LLM} Memory Agents: A Continual Learning View Beyond Parametric Updates},
   author    = {Anonymous},
   year      = {2026},
   note      = {Under review}
