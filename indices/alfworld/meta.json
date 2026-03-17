@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "source_mapping": "./AgentGym/agentenv-alfworld/configs/mappings_train.json",
+  "family_definition": "prefix_before_first_dash_in_task_type",
+  "taskA_family": "pick_and_place_simple",
+  "taskB_family": "pick_clean_then_place_in_recep",
+  "train_size": 200,
+  "test_size": 100,
+  "taskA_train_count": 200,
+  "taskA_test_count": 100,
+  "taskB_train_count": 200,
+  "taskB_test_count": 100,
+  "note_on_backend_indexing": "These indices are ALFWorld train mapping item_id (0..2419). The ALFWorld server builds a single games list by appending mappings_train then mappings_test."
+}

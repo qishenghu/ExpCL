@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.eggs/
+dist/
+build/
+.env
+*.swp
+*.swo
+*~
+.DS_Store
+runs/
+wandb/
+*.pkl
