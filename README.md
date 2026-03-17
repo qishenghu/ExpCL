@@ -195,10 +195,10 @@ Each run produces:
 ## Citation
 
 ```bibtex
-@inproceedings{anonymous2025experience,
+@inproceedings{anonymous2026experience,
   title     = {When Experience Helps and Hurts: A Continual Learning View of Memory {LLM} Agents},
   author    = {Anonymous},
-  year      = {2025},
+  year      = {2026},
   note      = {Under review}
 }
 ```
